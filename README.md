@@ -74,7 +74,7 @@ Amax-AR/
 ├── models/             # 3D models
 ├── unity-project/      # Core Unity project files
 ├── scene-files/        # Scene configurations
-├── docs/               # Design posters and assets
+├── frontend-design/               # Design posters and assets
 ```
 
 ---
