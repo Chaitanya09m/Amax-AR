@@ -125,6 +125,7 @@ Vuforia license keys and credentials are excluded from this repository for secur
 ## 📎 Author
 
 Developed by Chaitanya Mishra
+
 Linkedin - https://www.linkedin.com/in/chaitanya-mishra-8b2b391b5/
 
 ---
