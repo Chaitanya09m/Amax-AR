@@ -81,7 +81,7 @@ Amax-AR/
 
 ## 🎥 Demo
 
-👉 (Add your video link here or keep video file in repo)
+👉 https://www.linkedin.com/posts/chaitanya-mishra-8b2b391b5_augmentedreality-arvr-virtualreality-activity-7090733945473925120-MoSp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADIuCMYBfUcpM8FaRuxqAIO3OZTuV3mlQtA
 
 ---
 
