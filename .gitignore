@@ -1,0 +1,14 @@
+Library/
+[Ll]ibrary/
+Logs/
+[Ll]ogs/
+obj/
+Obj/
+Temp/
+UserSettings/
+PackageCache/
+*.csproj
+*.sln
+*.tgz
+.DS_Store
+*.tgz

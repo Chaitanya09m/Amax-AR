@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="qcar_config.xsd">
+  <Tracking>
+    <ImageTarget name="projector" size="100.000000 100.000000" />
+    <ImageTarget name="brain" size="100.000000 100.000000" />
+    <ImageTarget name="shpere" size="100.000000 68.500000" />
+    <ImageTarget name="pyramid" size="100.000000 86.343613" />
+    <ImageTarget name="cube" size="100.000000 108.000000" />
+    <ImageTarget name="cone" size="100.000000 100.000000" />
+    <ImageTarget name="cylinder" size="100.000000 105.562500" />
+    <ImageTarget name="Skull" size="100.000000 100.000000" />
+    <ImageTarget name="lungs" size="100.000000 108.000000" />
+    <ImageTarget name="Heart" size="100.000000 62.573963" />
+    <ImageTarget name="hand" size="100.000000 56.000000" />
+    <ImageTarget name="Arm" size="100.000000 124.875626" />
+    <ImageTarget name="thermometer" size="100.000000 100.000000" />
+    <ImageTarget name="telescope" size="100.000000 100.000000" />
+    <ImageTarget name="robot" size="100.000000 100.000000" />
+    <ImageTarget name="globe" size="100.000000 100.000000" />
+    <ImageTarget name="compas" size="100.000000 100.000000" />
+  </Tracking>
+</QCARConfig>
